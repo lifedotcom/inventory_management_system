@@ -1,0 +1,77 @@
+/* Global Styles */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+/* Input & Button Styling */
+input, button {
+    padding: 10px 12px;
+    margin: 6px 4px;
+    border-radius: 5px;
+    border: 1px solid #007bff;
+    font-size: 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Input Focus Effect */
+input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+}
+
+/* Button Styling */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #ff0000;
+    transform: translateY(-4px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Table Styling */
+table {
+    width: 80%;
+    margin-top: 25px;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Header */
+th {
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px;
+    font-weight: 600;
+}
+
+/* Table Cells */
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+/* Zebra Striping */
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Hover Effect on Rows */
+tr:hover {
+    background-color: #1fffff;
+}

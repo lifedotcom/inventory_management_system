@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory Management</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Inventory Management System</h2>
+
+<h3>Product Form</h3>
+<input type="text" id="id" placeholder="Product ID">
+<input type="text" id="name" placeholder="Product Name">
+<input type="number" id="quantity" placeholder="Quantity">
+<input type="number" id="price" placeholder="Price">
+
+<br>
+<button type="button" onclick="addProduct()">Add Product</button>
+<button type="button" onclick="updateProduct()">Update Product</button>
+
+<hr>
+
+<h3>Sell Product</h3>
+<input type="text" id="sale_product_id" placeholder="Product ID">
+<input type="number" id="sale_quantity" placeholder="Quantity Sold">
+<button type="button" onclick="sellProduct()">Sell</button>
+
+<hr>
+
+<h3>Products</h3>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="data"></tbody>
+</table>
+
+<hr>
+
+<h3>Sales History</h3>
+<table>
+    <thead>
+        <tr>
+            <th>Sale ID</th>
+            <th>Product ID</th>
+            <th>Quantity Sold</th>
+            <th>Date</th>
+        </tr>
+    </thead>
+    <tbody id="sales_data"></tbody>
+</table>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
